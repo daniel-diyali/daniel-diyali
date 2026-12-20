@@ -1,16 +1,16 @@
+# Manual only for now: the stored token stopped working and the cards filled with error text.
+# After replacing STATS_TOKEN, run this once by hand before turning a schedule back on.
 name: Update README cards
 
 on:
-  schedule:
-    - cron: "0 0 * * *" # Runs once daily at midnight
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
 
     steps:
       - uses: actions/checkout@v6
@@ -31,18 +31,18 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
 
-      - name: Generate pin card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=daniel-diyali&repo=Tell
-          path: profile/pin-tell.svg
-          token: ${{ secrets.STATS_TOKEN }}
+      - name: Refuse to publish error cards
+        run: |
+          if grep -q "Something went wrong" profile/stats.svg profile/top-langs.svg; then
+            echo "The stats action returned an error card. Check STATS_TOKEN."
+            exit 1
+          fi
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update README cards" || exit 0
+          git add profile/stats.svg profile/top-langs.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update README cards"
           git push
