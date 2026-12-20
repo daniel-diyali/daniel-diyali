@@ -35,4 +35,7 @@ Looking for **Summer 2027 SWE / ML internships**
 
 Also SQL, pandas, NumPy, Matplotlib, NUnit and CI/CD.
 
-<!-- snake -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="./profile/snake.svg">
+</picture>
