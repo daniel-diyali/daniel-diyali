@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="t d">
+  <title id="t">About me, as a terminal session</title>
+  <desc id="d">Name, location, focus, current work and availability: Pullman WA, CS at Washington State University, looking for Summer 2027 SWE or ML internships.</desc>
+  <defs>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+      .p { fill: #3fb950; } .c { fill: #e6edf3; } .k { fill: #79c0ff; } .v { fill: #d2a8ff; } .m { fill: #8b949e; }
+      .ln { opacity: 0; animation: show 0.01s forwards; }
+      .cur { animation: blink 1.1s steps(1) infinite; fill: #58a6ff; }
+      @keyframes show { to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .ln { animation: none; opacity: 1; } .cur { animation: none; } }
+    </style>
+  </defs>
+  <rect width="900" height="250" rx="12" fill="#0d1117"/>
+  <rect width="900" height="34" rx="12" fill="#161b22"/>
+  <rect y="22" width="900" height="12" fill="#161b22"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="450" y="22" text-anchor="middle" class="m" style="font-size:12px">daniel@pullman: ~</text>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="12" fill="none" stroke="#30363d"/>
+
+  <g class="ln" style="animation-delay:0.3s"><text x="24" y="68"><tspan class="p">$</tspan> <tspan class="c">whoami</tspan></text></g>
+  <g class="ln" style="animation-delay:0.9s"><text x="24" y="90" xml:space="preserve"><tspan class="k">name</tspan>      <tspan class="m">=</tspan> <tspan class="v">"Daniel Diyali"</tspan></text></g>
+  <g class="ln" style="animation-delay:1.2s"><text x="24" y="112" xml:space="preserve"><tspan class="k">school</tspan>    <tspan class="m">=</tspan> <tspan class="v">"Washington State University, CS + Math minor"</tspan></text></g>
+  <g class="ln" style="animation-delay:1.5s"><text x="24" y="134" xml:space="preserve"><tspan class="k">location</tspan>  <tspan class="m">=</tspan> <tspan class="v">"Pullman, WA"</tspan></text></g>
+
+  <g class="ln" style="animation-delay:2.1s"><text x="24" y="164"><tspan class="p">$</tspan> <tspan class="c">cat now.txt</tspan></text></g>
+  <g class="ln" style="animation-delay:2.7s"><text x="24" y="186"><tspan class="m">-</tspan> <tspan class="c">ClubHub: heading to WSU administrators for campus clubs</tspan></text></g>
+  <g class="ln" style="animation-delay:3s"><text x="24" y="206"><tspan class="m">-</tspan> <tspan class="c">transformer-ablations: 27 runs done, writing it up</tspan></text></g>
+  <g class="ln" style="animation-delay:3.3s"><text x="24" y="226"><tspan class="m">-</tspan> <tspan class="c">looking for Summer 2027 SWE / ML internships</tspan> <tspan class="cur">&#9608;</tspan></text></g>
+</svg>
