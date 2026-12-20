@@ -1,58 +1,38 @@
-<div align="center">
-
 # Daniel Diyali
 
-**CS @ Washington State University · Building toward AI Safety Research · AI/ML Fellow @ Break Through Tech**
+**Software engineering and applied ML / LLM systems, with a focus I'm building toward: AI evaluations and control.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/danieldiyali/)
-[![GitHub followers](https://img.shields.io/github/followers/daniel-diyali?label=Followers&style=social)](https://github.com/daniel-diyali)
+Computer Science (Math minor) at Washington State University · finishing Fall 2027 · Pullman, WA<br>
+Looking for **Summer 2027 SWE / ML internships**
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/danieldiyali/) · [diyalidaniel@gmail.com](mailto:diyalidaniel@gmail.com)
 
----
+## Currently
 
-## About
+- **ClubHub:** our team is on track to present it to WSU administrators for campus clubs
+- **Break Through Tech AI/ML Fellow:** wrapped the Fall 2026 AI Studio project, Spring AI Studio is next
+- **transformer-ablations:** all 27 runs are done; finishing the writeup
 
-CS undergrad at WSU (Math minor, graduating May 2028), transferred from Green River College. Two active fellowships right now: AI/ML Fellow at Break Through Tech and Applied AI Engineering Fellow at CodePath. I also work as a Resident Advisor at WSU Housing.
+## Featured projects
 
-Working toward AI safety research as a longer-term goal, targeting programs like MATS and the Anthropic Fellows program. Outside of coursework I build a lot through hackathons, usually solo, and I've got a solid winning record there.
-
----      
-
-## Projects
-
-| Project | What it does | Stack |
+| Project | Result | Stack |
 |---|---|---|
-| [ai-safety](https://github.com/daniel-diyali/ai-safety) | Self-study roadmap toward AI safety fellowships — ARENA prerequisites, PyTorch, alignment fundamentals | Python, PyTorch |
-| [Hallucination-Eval](https://github.com/daniel-diyali/Hallucination-Eval) | Evaluation harness scoring LLM outputs for faithfulness against HaluEval-QA | HuggingFace, DeBERTa-MNLI |
-| [fastapi-rag](https://github.com/daniel-diyali/fastapi-rag) | RAG system over FastAPI docs with a pluggable embedder architecture | FastAPI, ChromaDB, sentence-transformers |
-| [Tell](https://github.com/daniel-diyali/Tell) | Webcam-based fatigue and posture detection, built solo at QuackHacks 3.0 | MediaPipe, Gemini 2.5 Pro, ElevenLabs, Firebase |
-| [TREADMAPS](https://github.com/daniel-diyali/TREADMAPS) | Gemini-powered route recommender with a Snowflake data layer | FastAPI, TypeScript, Snowflake |
-| [multi_agent_system](https://github.com/daniel-diyali/multi_agent_system) | Multi-agent architecture experiments | Python |
-| [TutorFlow](https://github.com/daniel-diyali/TutorFlow) | Tutoring platform backend | Python, AWS Lambda, DynamoDB |
+| **[ClubHub](https://github.com/jordan-nguyen-vo-herbert/ClubHub)** · [live](https://clubhub-production-07456829.up.railway.app/) | 4-person club management app for WSU. I wrote nearly half of the team's 224 tests and worked on the front end. | Java, Spring Boot, PostgreSQL, JUnit, Selenium |
+| **[transformer-ablations](https://github.com/daniel-diyali/transformer-ablations)** | GPT-style model built from scratch. At 2x the trained context, RoPE's validation loss is 2.00 vs. 3.20 for learned positions (3 seeds each). | Python, PyTorch |
+| **[Governed Prompt Gateway](https://github.com/Break-Through-Tech/AI-Governance-1B-governed-prompt-gateway)** | Team project screening and routing LLM prompts. I built the toxicity screen: 0.88 F1 on a balanced ToxicChat sample, 0.58 on JailbreakBench. | Python, Hugging Face, LangGraph |
+| **[TREADMAPS](https://github.com/daniel-diyali/TREADMAPS)** | Weather-aware walking routes for the WSU campus, from a 2-person Crimson Code hackathon. I owned the backend. | FastAPI, Snowflake, Gemini |
+| **[Tell](https://github.com/daniel-diyali/Tell)** | Solo QuackHacks 3.0 build: a webcam coach for posture and fatigue that runs pose tracking in the browser. | React, MediaPipe, Gemini |
+| **[Rampage Road](https://github.com/daniel-diyali/rampage-road)** · [play](https://danieldiyali.itch.io/rampage-road) | 48-hour game jam entry with a teammate; I did the design and programming. | TypeScript, Phaser, Supabase |
 
----
+<p align="center">
+  <img src="./profile/positional-encoding.png" width="640" alt="Validation loss by context length: learned and sinusoidal positions degrade sharply past the trained 256 tokens, RoPE much less.">
+  <br><sub>From transformer-ablations: what happens past the training context</sub>
+</p>
 
 ## Stack
 
-`Python` `FastAPI` `React` `PyTorch` `scikit-learn` `LangChain` `FAISS` `AWS` `Snowflake` `LLM APIs`
+<img src="./profile/stack.svg" height="44" alt="Python, Java, C#, JavaScript, HTML, CSS, React, PyTorch, scikit-learn, R, Docker">
 
----
+Also SQL, pandas, NumPy, Matplotlib, NUnit and CI/CD.
 
-## Stats
-
-<div align="center">
-
-![Daniel's GitHub Stats](./profile/stats.svg)
-![Top Languages](./profile/top-langs.svg)
-![Pinned](./profile/pin-tell.svg)
-
-</div>
-
----
-
-<div align="center">
-
-[GitHub](https://github.com/daniel-diyali) · [LinkedIn](https://www.linkedin.com/in/danieldiyali/)
-
-</div>
+<!-- snake -->
